@@ -8896,7 +8896,7 @@ __metadata:
     jsonpath: "npm:^1.1.1"
     jszip: "npm:^3.10.1"
     lucide-react: "npm:^0.510.0"
-    markdown-to-jsx: "npm:^7.7.3"
+    markdown-to-jsx: "npm:^9.7.5"
     moment: "npm:2.30.1"
     next: "npm:14.2.14"
     next-sitemap: "npm:^4.2.3"
@@ -9327,12 +9327,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"markdown-to-jsx@npm:^7.7.3":
-  version: 7.7.3
-  resolution: "markdown-to-jsx@npm:7.7.3"
+"markdown-to-jsx@npm:^9.7.5":
+  version: 9.7.5
+  resolution: "markdown-to-jsx@npm:9.7.5"
   peerDependencies:
-    react: ">= 0.14.0"
-  checksum: 10c0/85b1c91a8d3ae03cfe828c6b76309702a913e681dad5a7e3a5324ec97153d89313be00a0ee423ab1c0bd61781ed181d76d4a54840d715b67756734da24211cf5
+    react: ">= 16.0.0"
+    solid-js: ">=1.0.0"
+    vue: ">=3.0.0"
+  peerDependenciesMeta:
+    react:
+      optional: true
+    react-native:
+      optional: true
+    solid-js:
+      optional: true
+    vue:
+      optional: true
+  checksum: 10c0/443d4e6783b8131195e278cd5833177fd13abd416faa8dcf74a205992c976a357e9a60f52fa90cbc57c7da588ee17ce3d1a0d8197f6c0bd5af9e06b107b5a129
   languageName: node
   linkType: hard
 
