@@ -99,7 +99,7 @@ jobs:
           # create a pull request
           - name: Create Pull Request
             id: cpr
-            uses: peter-evans/create-pull-request@v7
+            uses: peter-evans/create-pull-request@v8
             with:
               token: ${{ steps.get_workflow_token.outputs.token }}
               title: 'chore(roadmap): update roadmap.json'
