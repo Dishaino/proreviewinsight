@@ -20,7 +20,7 @@ jobs:
             private-key: ${{ secrets.PRIVATE_KEY }}
 
         - name: Fetch Contributors data
-          uses: actions/github-script@v7
+          uses: actions/github-script@v8
           env:
             ORGS: ${{ github.repository_owner }}
             REPO: ${{ github.event.repository.name }}
